@@ -1,99 +1,69 @@
-# URL Shortener
+#  URL Shortener
 
-A full-stack URL Shortener web application built using Python, Flask, SQLite, HTML, CSS, and Bootstrap. The application converts long URLs into short, shareable links and tracks link usage through click analytics.
-
-##  Live Demo
-
-Deployed on Render
+A modern URL Shortener web application built with **Python, Flask, SQLite, HTML, CSS, and Bootstrap**. This application allows users to convert long URLs into short, easy-to-share links and redirect users efficiently.
 
 ##  Features
 
-* Convert long URLs into short URLs
-* Automatic redirection to original URLs
-* Click tracking and analytics
-* URL history management
-* Responsive user interface
-* Database integration using SQLite
-* Cloud deployment using Render
-* GitHub version control
+* Shorten long URLs instantly
+* Generate unique short links
+* Fast URL redirection
+* Store URLs using SQLite database
+* Clean and responsive user interface
+* Easy to deploy and customize
 
-##  Tech Stack
+##  Technologies Used
 
-### Frontend
-
+* Python
+* Flask
+* SQLite
 * HTML5
 * CSS3
 * Bootstrap
 
-### Backend
-
-* Python
-* Flask
-* Flask-SQLAlchemy
-
-### Database
-
-* SQLite
-
-### Deployment
-
-* Render
-* Gunicorn
-
 ##  Project Structure
 
 ```text
-URL_SHORTENER/
+url_shortner/
 │
 ├── app.py
 ├── requirements.txt
-├── Procfile
-│
-├── templates/
-│   └── index.html
-│
+├── database.db
 ├── static/
-│   └── style.css
-│
-└── urls.db
+│   ├── css/
+│   └── js/
+├── templates/
+│   ├── index.html
+│   └── result.html
+└── README.md
 ```
 
 ##  Installation
 
-### Clone Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/vishnu-charitha/URL_SHORTENER.git
-cd URL_SHORTENER
+git clone https://github.com/chethan00007/url_shortner.git
 ```
 
-### Create Virtual Environment
+### 2. Navigate to Project Directory
 
 ```bash
-python -m venv venv
+cd url_shortner
 ```
 
-### Activate Virtual Environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-### Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run Application
+### 4. Run the Application
 
 ```bash
 python app.py
 ```
 
-Open:
+### 5. Open in Browser
 
 ```text
 http://127.0.0.1:5000
@@ -101,36 +71,36 @@ http://127.0.0.1:5000
 
 ##  How It Works
 
-1. User enters a long URL.
-2. Application generates a unique short code.
-3. URL mapping is stored in the SQLite database.
-4. A short URL is generated and displayed.
-5. When the short URL is visited, the application redirects users to the original URL.
-6. Click counts are updated automatically.
+1. Enter a long URL.
+2. Click the shorten button.
+3. Receive a unique short URL.
+4. Share the short URL with others.
+5. Users are redirected to the original destination URL.
 
-##  Challenges Solved
+##  Screenshots
 
-* URL mapping and redirection logic
-* Database integration using SQLAlchemy
-* Click tracking implementation
-* Cloud deployment using Render
-* Production configuration using Gunicorn
+Add screenshots of your application here.
 
 ##  Future Enhancements
 
 * User authentication
-* Custom short URLs
 * QR code generation
-* URL expiration dates
-* Advanced analytics dashboard
-* PostgreSQL integration
-* REST API support
+* URL analytics dashboard
+* Custom short URLs
+* Click tracking statistics
+
+##  Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+##  License
+
+This project is open-source and available under the MIT License.
 
 ##  Author
 
-Vishnu Charitha
+**Chethan**
 
-GitHub: https://github.com/vishnu-charitha
+GitHub Profile: https://github.com/chethan00007
 
-```
-```
+Repository: https://github.com/chethan00007/url_shortner
